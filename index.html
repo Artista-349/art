@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Angono Explored | Tourism Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2>ANGONO EXPLORED</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Homepage -->
+    <section id="home">
+        <h1>Discover Angono, Rizal</h1>
+
+        <p> <i>
+            Experience the beauty and rich culture of Angono, the Art Capital of the Philippines. Explore its historical landmarks, vibrant festivals, and local delicacies.
+        </p></i>
+
+        <a href="#destinations">Explore Destinations</a>
+    </section>
+
+    <!-- Destinations -->
+   
+<section id="destinations">
+
+    <h2>Explore Angono</h2>
+    <p>Discover the art, history, and culture of our town.</p>
+
+   <!-- Category Filters -->
+<div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="history">History</button>
+    <button class="filter-btn" data-filter="art">Art</button>
+    <button class="filter-btn" data-filter="culture">Culture</button>
+    <button class="filter-btn" data-filter="food">Local Food</button>
+    <button class="filter-btn" data-filter="nature">Nature & Views</button>
+</div>
+
+    <!-- Destination Cards -->
+    <div class="destination-container">
+
+        <div class="destination-card" data-category="history">
+            <img src="https://images.openai.com/static-rsc-4/kup1u5wykD9oTtMO7IWCEfShG17V0acCRy8-wcR56hvOzOObgYHIs1lVziLGs8cmzIqChIyCKWHWOHFZJw8PtK0now6fCSJWBz1XgJI8bAZvwkMuNdtPWOfvyc-V72hAATVPsykUKGu6cIgsIyNQH73q4qRJcbqONZLVvemP-AWvQP1v1VMUBku2eMuvyLEs?purpose=fullsize" alt="Angono Petroglyphs">
+
+            <div class="card-content">
+                <h3>Angono Petroglyphs</h3>
+                <p>Discover ancient rock carvings and Philippine history.</p>
+
+                <button class="explore-btn"
+                    data-title="Angono Petroglyphs"
+                    data-description="The Angono-Binangonan Petroglyphs feature prehistoric rock carvings that form an important part of Philippine cultural heritage.">
+                    Explore More
+                </button>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="art">
+            <img src="https://images.openai.com/static-rsc-4/qKbUAac309ivb7C3KhdAfyp0ERgtJ7itVEQX78sLp_8A7kHyAU61z_eSMnIaV2ceivgA9rOzAx-kK_KdB4MMPDDv1C3CgYGtTnf8Bv_tJDc4eV4bMQqXgno6NcWgCHKzlynJGPUw5TBJz8MA68unq4msIPsQD0rn4wLNjcbv2Qtd6a6ZrXSoBi88H-T7fo0I?purpose=fullsize" alt="Blanco Family Museum">
+
+            <div class="card-content">
+                <h3>Blanco Family Museum</h3>
+                <p>Explore beautiful paintings and artistic creations.</p>
+
+                <button class="explore-btn"
+                    data-title="Blanco Family Museum"
+                    data-description="A museum showcasing the paintings and artistic works of the Blanco family.">
+                    Explore More
+                </button>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="culture">
+            <img src="https://images.openai.com/static-rsc-4/guUBFbepePnkSuvkgTtbsq5NjVXiajYoS6eyHMeXRUjyZZhYrX6Zv369leq4jFpLcQB0CsxoFEEwQN_bS1c6jPDMRmBxMvdJlDr6SeFBWYeWQWkyVL6SlpsizGwBEOARaZqiw0bcZPAXyOgn8um1ATJZm_vzQCLAajSNasg82BNdB4_8Qy9WzSV_s-92IuVh?purpose=fullsize" alt="Higantes Festival">
+
+            <div class="card-content">
+                <h3>Higantes Festival</h3>
+                <p>Experience one of Angono's most famous traditions.</p>
+
+                <button class="explore-btn"
+                    data-title="Higantes Festival"
+                    data-description="A famous Angono celebration known for its giant papier-mâché figures and colorful cultural traditions.">
+                    Explore More
+                </button>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="art">
+            <img src="https://images.openai.com/static-rsc-4/OjwsL5QyCl1QtDxM68JNercEM9prZ1cLPOYKGZ7fYzJ3MK9U1GcL4YFPjzOHyh7Vu_zTpa5kVrldH1Ryldumu1CXqEPpNBD5tCc6HRO1SctH2cGczWSOG6uMB_ST5-CCtjYcSGAUJaemwk5TPJ2Pjw1LsPLUy2jvNTRC3ODxYYg5fP5AC5xosGTi5ir4ZBJx?purpose=fullsize" alt="Nemiranda Art House">
+
+            <div class="card-content">
+                <h3>Nemiranda Art House</h3>
+                <p>Discover sculptures and local artistic heritage.</p>
+
+                <button class="explore-btn"
+                    data-title="Nemiranda Art House"
+                    data-description="An art destination associated with local artist Nemesio Miranda Jr. and his creative works like painting and sculpture.">
+                    Explore More
+                </button>
+            </div>
+        </div>
+
+<!-- NEW CARD 1: FRIED ITIK -->
+<div class="destination-card" data-category="food">
+    <img src="https://images.openai.com/static-rsc-4/8M73nUVsE71gDK1f6tsb9t-D0f4VMVrxiqXBlNUhoIrWEH4YWoY-U0bxItcsIpjjHKbKf9iA0yDPvBNXqug0Rx_MfS5Q3iJ0o7N6tjSJS4o9ZvMO2_tiGy4oSIqyiJVMcGvUKXJ1XnhN1mXAbfzjI_Be1UKFpcBFY9ZE54EzgEXKz1DLr8-FTQA9gleC6Bfk?purpose=fullsize" alt="Fried Itik">
+
+    <div class="card-content">
+        <h3>Angono Fried Itik</h3>
+        <p>Discover one of Angono's famous delicacies, made from native duck cooked until crispy.</p>
+
+        <button class="explore-btn"
+            data-title="Angono Fried Itik"
+            data-description="Fried Itik is a well-known local delicacy in Angono. It is prepared using native duck and commonly served with a dipping sauce.">
+            Explore More
+        </button>
+    </div>
+</div>
+
+<!-- NEW CARD 2: BALAW-BALAW -->
+<div class="destination-card" data-category="food">
+    <img src="https://images.openai.com/static-rsc-4/pAuFv9ugp3MCH-Pu8FqkiqQvZqEh_jDMqk1dRvzDSf7g4jxZxZEHEwZbcKs6qLhrg0N5ekpMC4JFqAM-2VzCLvTfsmRPqYby0b1i4R7KkVCh2zA9CEM3D25Ap-BjRx2IkdOEIhzN-AUn7l_xbbcFhYAZHSoLILKJ-HENaI7Vp3ya_jmso40Uzg27q9_LAQBi?purpose=fullsize" alt="Balaw-Balaw Restaurant">
+
+    <div class="card-content">
+        <h3>Balaw-Balaw Restaurant</h3>
+        <p>Experience traditional Filipino dishes and discover Angono's unique food culture.</p>
+
+        <button class="explore-btn"
+            data-title="Balaw-Balaw Restaurant"
+            data-description="Balaw-Balaw Restaurant and Art Gallery combines traditional Filipino cuisine with local exotic dishes, offering a unique dining experience. It also features an art gallery showcasing local artists.">
+            Explore More
+        </button>
+    </div>
+</div>
+
+<!-- NEW CARD 3: TEASPOON IN THE SKY -->
+<div class="destination-card" data-category="food">
+    <img src="https://images.openai.com/static-rsc-4/x-qiw_mDpOcS33GAzjHDzmiPGHqNMd82jQfid3txRmLEp81H5WVqQJgnWbDK9rRuYixmx9CK64QLPU6UQL5QkLd9JWK8Q6xPrgMmKq8-qP2qVWV5kd5OgZvzENhGKfh3bLlPxHQnvthMZosOvTToJxREHJ8KhcFW8-vaItySKx_P96ugNBO77wJSpnhxrH3C?purpose=fullsize" alt="Teaspoon in the Sky">
+
+    <div class="card-content">
+        <h3>Teaspoon in the Sky</h3>
+        <p>Enjoy refreshments and a relaxing atmosphere while appreciating the surrounding views.</p>
+
+        <button class="explore-btn"
+            data-title="Teaspoon in the Sky"
+            data-description="A café and dining destination where visitors can relax, enjoy refreshments, and appreciate the surrounding scenery.">
+            Explore More
+        </button>
+    </div>
+</div>
+
+<!-- NEW CARD 4: KAPE-HINGAHAN -->
+<div class="destination-card" data-category="food">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcyKJtCb5y61U-tEl-uxS9-iK8Kxgins4VA7fZaznkaArOZWtl3b8xTWS4&s=10" alt="Kape-Hingahan">
+
+    <div class="card-content">
+        <h3>Kape-Hingahan</h3>
+        <p>Take a break, enjoy a cup of coffee, and appreciate the scenery.</p>
+
+        <button class="explore-btn"
+            data-title="Kape-Hingahan"
+            data-description="A coffee spot where visitors can relax and enjoy refreshments.">
+            Explore More
+        </button>
+    </div>
+</div>
+
+<!-- NEW CARD 5: DOMSA VIEWPOINT -->
+<div class="destination-card" data-category="nature">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-zOZM16i4QqDY0-Vu3okz10tnv0QndAeWbjxcY9Hk966TGlxupnH_iTk&s=10" alt="DOMSA Viewpoint">
+
+    <div class="card-content">
+        <h3>DOMSA Viewpoint</h3>
+        <p>Enjoy scenic surroundings and take memorable photographs.</p>
+
+        <button class="explore-btn"
+            data-title="DOMSA Viewpoint"
+            data-description="A destination for motorist and cyclist enthusiasts to enjoy scenic views and see the half carved mountain of Angono.">
+            Explore More
+        </button>
+    </div>
+</div>
+
+<!-- NEW CARD 6: LAKESIDE -->
+<div class="destination-card" data-category="nature">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiLNZs7wbtmas4mH1q0VZwbFiBiuRMo3oGR3rb5-0M_5-yQ_l17o9rAyuZ&s=10" alt="Angono Lakeside">
+
+    <div class="card-content">
+        <h3>Angono Lakeside</h3>
+        <p>Enjoy a peaceful atmosphere beside the beautiful Laguna de Bay.</p>
+
+        <button class="explore-btn"
+            data-title="Angono Lakeside"
+            data-description="See the beautiful Laguna de Bay and enjoy a peaceful atmosphere and food in the lakeside.">
+            Explore More
+        </button>
+    </div>
+</div>
+
+    </div>
+</section>
+
+
+<!-- Destination Information Popup -->
+<div id="destination-modal" class="modal">
+
+    <div class="modal-content">
+
+        <button id="close-modal" class="close-btn">&times;</button>
+
+        <h2 id="modal-title">Destination Name</h2>
+
+        <p id="modal-description">
+            Destination information appears here.
+        </p>
+
+    </div>
+
+</div>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Angono</h2>
+
+        <p>
+            Angono is considered the Art Capital of the Philippines, known for its rich cultural heritage, vibrant festivals, and artistic community. It is home to renowned artists and historical landmarks that reflect the town's unique identity.
+        </p>
+    </section>
+<!-- LOCAL TOURISM INFORMATION -->
+<section id="tourism-info">
+
+    <h2>Plan Your Visit to Angono</h2>
+
+    <p>
+        For more information about Angono's tourist
+        destinations, local attractions, and tourism
+        activities, visitors may contact the
+        Municipal Tourism Office of Angono, Rizal.
+    </p>
+
+</section>
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Angono Explored. All Rights Reserved.</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

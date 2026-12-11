@@ -1,0 +1,300 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f2e9;
+    color: #333;
+}
+
+/* NAVIGATION BAR */
+
+header {
+    background-color: #234b38;
+    padding: 20px 50px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HOMEPAGE */
+
+#home {
+    background-color: #315c45;
+    color: white;
+    text-align: center;
+    padding: 150px 20px;
+}
+
+#home h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+#home p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+#home a {
+    background-color: #e5c58c;
+    color: #234b38;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* DESTINATIONS AND ABOUT */
+
+#destinations,
+#about {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#destinations h2,
+#about h2 {
+    color: #234b38;
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #234b38;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* DESTINATION FILTERS */
+
+.filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.filter-btn {
+    padding: 10px 22px;
+    border: 1px solid #315c45;
+    background: transparent;
+    color: #315c45;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background-color: #315c45;
+    color: white;
+}
+
+/* DESTINATION CARDS */
+
+.destination-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+.destination-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: transform 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-7px);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    color: #234b38;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    margin-bottom: 18px;
+    line-height: 1.5;
+}
+
+.explore-btn {
+    background-color: #315c45;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.explore-btn:hover {
+    background-color: #1c3829;
+}
+
+/* INFORMATION POPUP */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    background-color: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 100%;
+    position: relative;
+    text-align: center;
+}
+
+.modal-content h2 {
+    color: #234b38;
+    margin-bottom: 20px;
+}
+
+.modal-content p {
+    line-height: 1.6;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    font-size: 28px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+    .destination-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    header {
+        padding: 20px;
+    }
+}
+/* EXTRA DESTINATION CARD IMPROVEMENTS */
+
+.destination-card {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+}
+
+.destination-card img {
+    transition: transform 0.4s ease;
+}
+
+.destination-card:hover img {
+    transform: scale(1.04);
+}
+
+/* BETTER CARD LAYOUT */
+
+.destination-container {
+    align-items: stretch;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.card-content p {
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.explore-btn {
+    margin-top: auto;
+}
+.explore-btn {
+    margin-top: auto;
+}
+
+/* TOURISM INFORMATION */
+
+#tourism-info {
+    text-align: center;
+    padding: 70px 25px;
+    background-color: #e9e5d8;
+}
+
+#tourism-info h2 {
+    color: #234b38;
+    margin-bottom: 20px;
+}
+
+#tourism-info p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
